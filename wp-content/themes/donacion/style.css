@@ -1,0 +1,495 @@
+/*
+Theme Name: Donacion  
+Theme URI: https://www.donacion.com/  
+Author: Mustak Ahmed Rion  
+Author URI: https://mustakahmedrion.org/  
+Description: The default theme for 2020, designed to fully utilize the flexibility of the block editor.  
+Tags: blog, one-column, custom-background, custom-colors, custom-logo, custom-menu, editor-style, featured-images,  
+footer-widgets, full-width-template, rtl-language-support, sticky-post, theme-options, threaded-comments,  
+translation-ready, block-styles, wide-blocks, accessibility-ready  
+Version: 1.0.0  
+Requires at least: 4.6  
+Tested up to: 6.4
+Requires PHP: 7.4  
+License: GNU General Public License v2 or later  
+License URI: http://www.gnu.org/licenses/gpl-2.0.html  
+Text Domain: donacion  
+This theme, like WordPress itself, is licensed under the GPL.  
+Use it to create something awesome, enjoy the process, and share your knowledge with others.
+Copyright: Copyright © 2021 All Rights Reserved by ThemePure.
+*/
+@media (max-width: 1000px) {
+  .top_social a.active:nth-child(n+5) {
+     display: none;
+  }
+}
+
+body.admin-bar .header-transparent {
+  top: 32px;
+}
+.page_pagination.text-center ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.page_pagination.text-center ul li {
+  list-style: none;
+}
+.page_pagination.text-center ul li span.current,.page_pagination.text-center ul li span.dots {
+    background-color: var(--clr-theme-1);
+    color: #fff;
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+    border-radius: 50%;
+    text-decoration: none;
+    margin: 0 5px;
+    margin-bottom: 10px;
+}
+.widget_tag_cloud a{
+  font-size: 12px !important;
+}
+
+.feed_widget_img img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+.single_feed_widget.has_border:last-child {
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+.social_share a {
+    text-decoration: none;
+}
+.details_thumb a img {
+    max-width: 100%;
+    height: auto;
+}
+.replay_btn:is(.has_abs) {
+    cursor: pointer;
+}
+.replay_btn.has_abs a {
+    text-decoration: none;
+}
+.comment-form {
+    background: #f6f6f6;
+    border-radius: 30px;
+    padding: 50px;
+    padding-bottom: 30px;
+}
+.latest_comments ul li .children {
+    padding-left: 130px;
+}
+.comment_avater a img {
+    border-radius: 50%;
+}
+.comment-reply-title small a {
+    font-size: 27px;
+    color: #f15b43;
+    margin-left: 20px;
+}
+.breadcrumb-list span[typeof="ListItem"] {
+    color: #fff;
+    font-size: 16px;
+    display: inline-block;
+    position: relative;
+    padding-right: 18px;
+    margin-right: 20px;
+}
+
+.breadcrumb-list span[typeof="ListItem"]:before {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    width: 2px;
+    height: 15px;
+    content: "";
+    background-color: #adadad;
+    transform: translateY(-50%);
+}
+.breadcrumb-list span[typeof="ListItem"]:last-child::before {
+   display: none;
+}
+.breadcrumb-list span[typeof="ListItem"] a {
+    text-decoration: none;
+}
+.breadcrumb-list span[typeof="ListItem"] .current-item {
+    color: #ffae00;
+}
+.footer_links:is(.footer_links_2) ul li {
+    margin-bottom: 0 !important;
+    padding-bottom: 20px;
+}
+.fnews_img img {
+    height: auto;
+}
+body.home .breadcrumb_area {
+    display: none;
+}
+.post-dot-shape {
+    display: none;
+}
+
+
+/* plugin  */
+.img_effect_white a img {
+    height: auto;
+}
+.choose_abs.theme-2 svg.e-font-icon-svg,.choose_abs.theme-2 svg {
+    width: 60px;
+    fill: #fff;
+    position: absolute;
+    left: 43px;
+    top: 45%;
+    height: 60px;
+    color: #fff;
+}
+.nfeed_meta a {
+    font-size: 14px;
+}
+.nfeed_meta:first-child {
+   margin-right: 10px;
+}
+.hero_shape img{
+    width: 100%;
+    height: 100% !important;
+    object-fit: cover;
+}
+
+
+.causes_custom_donation_form .charitable-donation-form.charitable-template-standard .donation-amounts li span.description {
+    display: none;
+}
+.causes_custom_donation_form .charitable-donation-form .donation-amounts {
+    display: flex;
+}
+.causes_custom_donation_form .charitable-donation-form.charitable-template-standard .donation-amounts .donation-amount {
+    border: 0;
+    margin: 0;
+}
+
+.causes_custom_donation_form .charitable-donation-form.charitable-template-standard .donation-amounts li.donation-amount.suggested-donation-amount {
+    padding: 0 35px;
+    height: 60px;
+    border: 2px solid #ebebeb;
+    border-radius: 30px;
+    background-color: transparent;
+    text-align: center;
+    margin-right: 15px;
+    margin-bottom: 20px;
+    line-height: 58px;
+    transition: .4s;
+}
+.causes_custom_donation_form .charitable-donation-form.charitable-template-standard .donation-amounts li.donation-amount.suggested-donation-amount.selected {
+    background-color: var(--clr-theme-1);
+    color: var(--clr-common-white);
+    border-color: var(--clr-theme-1);
+}
+.causes_custom_donation_form.charitable-donation-form .donation-amounts .donation-amount .custom-donation-amount-wrapper,.causes_custom_donation_form .charitable-donation-form .donation-amounts .donation-amount>label {
+    padding: 0;
+}
+.causes_custom_donation_form .charitable-donation-form .donation-amounts .donation-amount .amount {
+    font-weight: 500;
+}
+.causes_custom_donation_form .charitable-donation-options {
+    display: flex;
+    flex-direction: column-reverse;
+}
+.causes_custom_donation_form .charitable-donation-form.charitable-template-standard .donation-amounts.donation-suggested-amount li input[type=text] {
+    height: 60px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #efefef;
+    background-color: white;
+    box-shadow: 0px 16px 32px 0px rgba(0, 0, 0, 0.06);
+    border-radius: 30px;
+    padding: 0 25px;
+    margin-bottom: 20px;
+    line-height: 60px;
+    width: 250px;
+    padding-left: 70px;
+}
+.causes_custom_donation_form .donation-amount.custom-donation-amount.selected {
+   position: relative;
+}
+.causes_custom_donation_form .donation-amount.custom-donation-amount::before {
+    position: absolute;
+    content: "\f155";
+    font-family: "Font Awesome 5 Pro";
+    font-weight: 400;
+    border: 2px solid var(--clr-theme-1);
+    padding: 0 25px;
+    border-radius: 30px;
+    height: 60px;
+    line-height: 60px;
+    top: 4px;
+    left: 0;
+    transition: .3s;
+    color: #fff;
+    background-color: var(--clr-theme-1);
+}
+
+.causes_custom_donation_form .charitable-donation-form .donation-amounts .donation-amount .custom-donation-amount-wrapper,.causes_custom_donation_form .charitable-donation-form .donation-amounts .donation-amount>label {
+    padding: 0;
+}
+.causes_custom_donation_form .charitable-donation-form.charitable-template-standard .donation-amounts.donation-suggested-amount li label {
+    margin-bottom: 0;
+}
+.causes_custom_donation_form .charitable-donation-form.charitable-template-standard .charitable-fieldset {
+    margin: 0;
+    padding: 0 !important;
+    border: 0;
+}
+
+.causes_custom_donation_form .charitable-donation-form.charitable-template-standard .charitable-fieldset.odd {
+    margin-bottom: 30px;
+    border-bottom: 1px solid rgba(18, 16, 24, 0.08);
+}
+
+.causes_custom_donation_form .charitable-donation-form.charitable-template-standard #charitable-donor-fields #charitable-user-fields input {
+    height: 60px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #efefef;
+    background-color: white;
+    box-shadow: 0px 16px 32px 0px rgba(0, 0, 0, 0.06);
+    border-radius: 30px;
+    padding: 0 25px;
+    margin-bottom: 20px;
+    line-height: 60px;
+}
+.causes_custom_donation_form .charitable-donation-form.charitable-template-standard #charitable-donor-fields .charitable-form-header,.causes_custom_donation_form .charitable-donation-form.charitable-template-standard .charitable-fieldset .charitable-form-header {
+    padding: 0;
+    font-size: 20px;
+    font-family: var(--tp-ff-p);
+    font-weight: 600;
+    color: var(--tp-common-mulberry);
+}
+.causes_custom_donation_form .charitable-donation-form.charitable-template-standard #charitable-donor-fields #charitable-user-fields .charitable-form-field label {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--tp-common-mulberry);
+    margin-bottom: 10px;
+}
+
+.causes_custom_donation_form .charitable-donation-form.charitable-template-standard #charitable-donor-fields #charitable-user-fields{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+.causes_custom_donation_form .charitable-donation-form.charitable-template-standard #charitable-donor-fields #charitable-user-fields .charitable-form-field {
+    width: 50%;
+    padding: 0 8px;
+}
+
+.causes_custom_donation_form .charitable-form-field {
+    margin-top: 20px;
+}
+.causes_custom_donation_form .charitable-donation-form.charitable-template-standard #charitable-donor-fields .charitable-form-fields {
+    margin-bottom: 10px;
+}
+.causes_custom_donation_form .charitable-donation-form.charitable-template-standard #charitable-gateway-fields .charitable-gateway-fields.charitable-form-fields input {
+    height: 60px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #efefef;
+    background-color: white;
+    box-shadow: 0px 16px 32px 0px rgba(0, 0, 0, 0.06);
+    border-radius: 30px;
+    padding: 0 25px;
+    margin-bottom: 20px;
+    line-height: 60px;
+}
+.causes_custom_donation_form .charitable-submit-field .button {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    min-width: 140px;
+    font-weight: 700;
+    height: 60px;
+    line-height: 60px;
+    color: var(--clr-common-white);
+    padding: 0 45px;
+    background-color: var(--clr-theme-2);
+    border-radius: 30px;
+}
+.causes_custom_donation_form .charitable-donation-form.charitable-template-standard .charitable-fieldset-field-wrapper>:last-child, .charitable-donation-form.charitable-template-standard .charitable-fieldset>:last-child {
+    margin-bottom: 25px;
+}
+.causes_custom_donation_form #charitable-donation-form .charitable-notice {
+    margin-bottom: 30px;
+}
+.causes_custom_donation_form .charitable-notice>ul.charitable-notice-errors li {
+    font-weight: 500;
+}
+.causes_custom_donation_form p.login-prompt a{
+    font-weight: 500;
+    line-height: 1.5;
+    border-bottom: 2px solid #ddd;
+    text-decoration: none;
+}
+.causes_custom_donation_form p.login-prompt a:hover{
+    border-color: transparent;
+}
+.causes_custom_donation_form form#loginform p.login-username input,.causes_custom_donation_form form#loginform p.login-password input {
+    padding: 0 35px;
+    height: 60px;
+    border: 2px solid #ebebeb;
+    border-radius: 30px;
+    background-color: transparent;
+    text-align: center;
+    margin-right: 15px;
+    line-height: 58px;
+    transition: .4s;
+    width: 100%;
+}
+.causes_custom_donation_form form#loginform p.login-username label,.causes_custom_donation_form form#loginform p.login-password label,.causes_custom_donation_form form#loginform p.login-remember label {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--tp-common-mulberry);
+    margin-bottom: 10px;
+}
+.causes_custom_donation_form form#loginform p.login-submit input {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    min-width: 140px;
+    font-weight: 700;
+    height: 60px;
+    line-height: 60px;
+    color: var(--clr-common-white);
+    padding: 0 45px;
+    background-color: var(--clr-theme-2);
+    border-radius: 30px;
+    border: 0;
+}
+.causes_custom_donation_form .charitable-login-form {
+    padding: 0;
+    margin-bottom: 30px;
+    border: 0;
+}
+.causes_custom_donation_form .charitable-donation-form .donation-amount.selected, .charitable-donation-amount-form .donation-amount.selected, .charitable-notice, .charitable-drag-drop-images li:hover a.remove-image, .supports-drag-drop .charitable-drag-drop-dropzone.drag-over {
+    border-color: #efefef !important;
+}
+
+.causes_custom_donation_form .charitable-notice>ul.charitable-notice-errors li:before {
+    color: #f15b43;
+}
+
+.img_pagination img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.campaign-time-left {
+    display: none;
+}
+
+
+.sidebar_widget.widget_charitable_donate_widget .charitable-donation-form.charitable-template-standard .donation-amounts li span.description{
+   display: none; 
+}
+
+.sidebar_widget.widget_charitable_donate_widget .charitable-donation-form .donation-amounts .donation-amount {
+    padding: 0 35px;
+    height: 60px;
+    border: 2px solid #ebebeb;
+    border-radius: 30px;
+    background-color: transparent;
+    text-align: center;
+    margin-bottom: 20px;
+    line-height: 58px;
+    transition: .4s;
+    margin: 0;
+}
+.sidebar_widget.widget_charitable_donate_widget .charitable-donation-form .donation-amounts .donation-amount label {
+   padding: 0;
+   margin: 0;
+}
+.sidebar_widget.widget_charitable_donate_widget .charitable-donation-form .donation-amounts .donation-amount.selected {
+    background-color: var(--clr-theme-1);
+    color: var(--clr-common-white);
+    border-color: var(--clr-theme-1);
+}
+.sidebar_widget.widget_charitable_donate_widget .charitable-donation-form.charitable-template-standard .donation-amounts.donation-suggested-amount li input[type=text] {
+    border: 0;
+    line-height: 42px;
+    padding: 0;
+}
+.sidebar_widget.widget_charitable_donate_widget .charitable-donation-form.charitable-template-standard .donation-amounts.donation-suggested-amount li  {
+    margin-bottom: 0;
+}
+.sidebar_widget.widget_charitable_donate_widget .donate-button {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    min-width: 140px;
+    font-weight: 700;
+    height: 60px;
+    line-height: 60px;
+    color: var(--clr-common-white);
+    padding: 0 45px;
+    background-color: var(--clr-theme-2);
+    border-radius: 30px;
+}
+.sidebar_widget.widget_charitable_donate_widget .charitable-donation-options {
+    display: flex;
+    flex-direction: column-reverse;
+    margin-bottom: 30px;
+}
+.sidebar_widget.widget_charitable_donate_widget .charitable-donation-form .donation-amounts {
+    grid-gap: 15px;
+}
+
+.donar_post_img img {
+    border-radius: 50%;
+}
+.choose_card .choose_icon {
+    font-size: 60px;
+    position: absolute;
+    left: 38px;
+    top: 50%;
+    line-height: 1;
+    margin-top: -30px;
+}
+.choose_card .choose_icon svg,.choose_card .choose_icon img {
+    width: 60px;
+    height: 70px;
+    object-fit: cover;
+}
+.theme-1.choose_card .choose_icon svg {
+    fill: var(--clr-theme-1);
+}
+.theme-2.choose_card .choose_icon svg {
+    fill: var(--clr-theme-2);
+}
+.theme-3.choose_card .choose_icon svg {
+    fill: var(--clr-theme-3);
+}
+.theme-6.choose_card .choose_icon svg {
+    fill: var(--clr-theme-6);
+}
+
+.row > div:nth-child(3) .choose_card {
+    transform: translateX(30px);
+}
+.row > div:nth-child(4) .choose_card {
+    transform: translateX(30px);
+}
+.hotline_wrapper svg,.hotline_wrapper i {
+    height: 70px;
+    width: 70px;
+    font-size: 70px;
+    fill: #f03800;
+}
+.hotline_wrapper svg,.hotline_wrapper i {
+    margin-right: 28px;
+}
+.mc4wp-form-fields {
+    position: relative;
+}
